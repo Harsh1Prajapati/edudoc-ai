@@ -1,0 +1,17 @@
+{
+  "Physics": {
+    "most frequent": 11,
+    "frequent and rare": 18,
+    "model": 46
+  },
+  "Business": {
+    "most frequent": 13,
+    "frequent and rare": 13,
+    "model": 47
+  },
+  "Statistics": {
+    "most frequent": 16,
+    "frequent and rare": 13,
+    "model": 37
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "bias": -10.33,
+  "weights": {
+    "often": 4.476,
+    "rare": 4.384,
+    "inTitle": 1.337,
+    "defined": 2.301,
+    "named": 2.649,
+    "held": -0.393,
+    "early": -0.192,
+    "spread": -2.098,
+    "onTopic": 1.528,
+    "acronym": -1.685,
+    "two": 2.27,
+    "three": 1.859,
+    "nested": -1.625,
+    "oddEnd": 0.157,
+    "ingStart": -0.644,
+    "joined": -2.533
+  }
+}
